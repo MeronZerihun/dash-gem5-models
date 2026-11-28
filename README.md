@@ -27,7 +27,7 @@ README for the exact commands).
 
 Each model gets its own tree under `trees/`, so several models can be built and run side by side. The experiment
 scripts in `dash-artifacts` call `setup-model.sh` themselves. Clone this repository next to `dash-artifacts`
-(for example `~/dash-gem5` and `~/dash-artifacts`), or set `DASH_GEM5` to its path.
+(for example `~/dash-gem5-models` and `~/dash-artifacts`), or set `DASH_GEM5` to its path.
 
 ## How the trees were produced
 
