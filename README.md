@@ -35,3 +35,8 @@ The models were developed as branches of one gem5 repository. `gem5/` is the com
 `git diff --binary` from that base to the model's branch. The `native` model comes from a separate copy of gem5 and
 is expressed the same way. Every tree that `setup-model.sh` creates is byte-identical to the branch the paper's
 results were produced with.
+
+## Licence
+
+gem5 is under its own licence (`gem5/LICENSE`, `gem5/COPYING`). The Dash changes in `models/*.patch` and
+`setup-model.sh` are under the MIT License; see `LICENSE`.
